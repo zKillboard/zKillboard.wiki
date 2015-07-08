@@ -1,6 +1,8 @@
 ## API
 The zKillboard API is for developers and/or enthusiasts who wants to integrate zKB into their website and/or application.
 
+[An API is also provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
+
 ### Rules
 * Do not hammer the server with API requests. Be polite.
 * If you must do several requests in a row, place space them out as much as possible.
