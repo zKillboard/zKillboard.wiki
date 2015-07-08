@@ -4,7 +4,7 @@ zKillboard provides a statistics API that allows access to all the stats that zK
 
 [An API is also provided for fetching killmails.](https://github.com/zKillboard/zKillboard/wiki/API)
 
-# Usage
+### Usage
 
 Formatting for the API works like so:
 
