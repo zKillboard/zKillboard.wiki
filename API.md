@@ -1,5 +1,4 @@
-## API
-The zKillboard API is for developers and/or enthusiasts who wants to integrate zKB into their website and/or application.
+zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
 
 [An API is also provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
 
