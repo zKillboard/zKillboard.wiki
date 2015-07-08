@@ -1,1 +1,2 @@
-API can be found here...
+* [An API is provided for fetching killmails.](https://github.com/zKillboard/zKillboard/wiki/API)
+* [An API is provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
