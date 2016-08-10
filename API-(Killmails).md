@@ -25,6 +25,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * Up to 10 IDs can be fetched at the same time, by seperating them with a , (Comma)
 * pastSeconds returns only kills that have happened in the past x seconds.
 * pastSeconds can maximum go up to 7 days (604800 seconds)
+* iskValue will returns killmails that have a value equal to or greater than the value passed
 * Default return is JSON, XML is available with '/xml/' parameter.
 * Remember to finish with a / (Forward slash)
 * All modifiers can be combined in any order
@@ -76,6 +77,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * /solarSystemID/#/
 * /regionID/#/
 * /warID/#/
+* /iskValue/#/
 
 ### Information modifiers
 * /no-items/
