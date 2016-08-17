@@ -1,0 +1,7 @@
+An API endpoint is provided as a dump feature for providing access to the history of all killmails contained within zkillboard.
+
+    https://zkillboard.com/api/history/20160816/
+
+format: https://zkillboard.com/api/history/:date/ with :date in YYYYMMDD format
+
+The endpoint will provide the killID and hash for all killmails that zkillboard knows about on the provided date.
