@@ -1,4 +1,11 @@
+## ** ATTENTION **
+Are you looking to get all the killmails as they happen? Check out [RedisQ](https://github.com/zKillboard/RedisQ) rather than relying on the API.
+
+##
+
 zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
+
+
 
 [An API is also provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
 
@@ -18,7 +25,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * All IDs used with the API are CCP IDs
 * The API will deliver a maximum of 200 killmails per request.
 * If the '/limit/' modifier is used, then '/page/' is unavailable.
-* startTime and endTime is datetime timestamps, in the format 'YmdHi'.. Example '2012-11-25 19:00' is written as '201211251900'
+* startTime and endTime is datetime timestamps, in the format 'YmdHi'.. Example '2012-11-25 19:00' is written as '201211251900'. These must end in 00.
 * If you use startTime the orderDirection will be ascending.
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'
@@ -41,7 +48,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 
 ### URL Info
 * ''#'' is a number
-* ''YmdHi'' is a timestamp in the following format: ''201201012333'' (2012-01-01 23:33)
+* ''YmdHi'' is a timestamp in the following format: ''201201012300'' (2012-01-01 23:33)
 * ''Y'' is a year in the following format: ''2012''
 * ''m'' is a month in the following format: ''01''
 
