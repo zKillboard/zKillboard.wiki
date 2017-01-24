@@ -55,8 +55,8 @@ zKillboard provides an API that allows access to fetch all killmails held within
 ### Page / Time / Limit modifiers
 * /limit/#/
 * /page/#/
-* /startTime/YmdHi/
-* /endTime/YmdHi/
+* /startTime/YmdHi/ (must end in 00)
+* /endTime/YmdHi/ (must end in 00)
 * /year/Y/
 * /month/m/
 * /beforeKillID/#/
