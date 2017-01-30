@@ -40,6 +40,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * JSONP is available
 * The API has CORS set.
 * Page requests over 10 are only allowed for characterID, corporationID and allianceID
+* The modifier zkbOnly returns a very limited amount of data, including the killID, hash, points, and value of the kill. Everything else can be fetched using the killID + hash in your code.
 
 ### Defaults
 * Default sort is desc (latest to oldest)
@@ -90,6 +91,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 ### Information modifiers
 * /no-items/
 * /no-attackers/
+* /zkbOnly/
 
 ### Format modifiers
 * /xml/
