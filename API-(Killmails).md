@@ -71,6 +71,8 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * /w-space/
 * /solo/
 * /finalblow-only/
+* /awox/ Boolean, pass 0 or 1
+* /npc/ Boolean, pass 0 or 1
 
 ### Order modifiers
 * /orderDirection/asc/ (Oldest to latest)
