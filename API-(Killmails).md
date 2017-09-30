@@ -21,7 +21,6 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * When developing a tool, try caching the requests locally.
 
 ### Extra Info (Read before you start fetching)
-* There are no rate limitations when accessing zkillboard's API, but do be polite.
 * All IDs used with the API are CCP IDs
 * The API will deliver a maximum of 200 killmails per request.
 * If the '/limit/' modifier is used, then '/page/' is unavailable.
@@ -29,11 +28,10 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * If you use startTime the orderDirection will be ascending.
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'
-* Up to 10 IDs can be fetched at the same time, by seperating them with a , (Comma)
+* Up to 10 IDs can be fetched at the same time, by seperating them with a , (Comma) and they must be in sequential order
 * pastSeconds returns only kills that have happened in the past x seconds.
 * pastSeconds can maximum go up to 7 days (604800 seconds)
 * iskValue will returns killmails that have a value equal to or greater than the value passed
-* Default return is JSON, XML is available with '/xml/' parameter.
 * Remember to finish with a / (Forward slash)
 * All modifiers can be combined in any order
 * If you do not pass /killID/ then you must pass at least two of the following modifiers. ''/w-space/'', '/solo/' or any of the '/xID/' ones. (characterID, allianceID, factionID etc.)
@@ -95,19 +93,17 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * /no-attackers/
 * /zkbOnly/
 
-### Format modifiers
-* /xml/
-
 ### Examples
 * https://zkillboard.com/api/kills/w-space/
-* https://zkillboard.com/api/kills/w-space/xml/
 * https://zkillboard.com/api/losses/solo/
-* https://zkillboard.com/api/losses/solo/xml/
 * https://zkillboard.com/api/kills/characterID/268946627/
 * https://zkillboard.com/api/kills/characterID/268946627,1633218082/
-* https://zkillboard.com/api/kills/characterID/268946627/xml/
 * https://zkillboard.com/api/solo/kills/characterID/268946627/
 * https://zkillboard.com/api/w-space/corporationID/98076299/
 * https://zkillboard.com/api/w-space/corporationID/98076299/page/2/
 * https://zkillboard.com/api/kills/shipID/644,638/orderDirection/asc/
 * https://zkillboard.com/api/kills/regionID/10000002/
+
+### Deprecated
+
+* /xml/ is no longer supported. All results are returned in json format
