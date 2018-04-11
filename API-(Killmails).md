@@ -13,7 +13,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * Do not hammer the server with API requests. Be polite.
 * If you must do several requests in a row, place space them out as much as possible.
 * Please send 'Accept-Encoding: gzip' as header, to help save bandwidth.
-* Please send 'User-Agent: **\<something>**' as a header. Replace **\<something>** with your name, email, website etc. Example: User-Agent: https://zkillboard.com/ Maintainer: Bob <bob@example.com>
+* Please send 'User-Agent: **\<something>**' as a header. Replace **\<something>** with your name, email, website etc. Example: User-Agent: https://example.com/ Maintainer: Bob <bob@example.com>
 
 ### Advice
 * If you are hitting the API limit, perhaps you should condense your requests.  E.G., instead of requesting one character at a time, request multiple characters.
@@ -28,7 +28,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * If you use startTime the orderDirection will be ascending.
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'
-* Up to 10 IDs can be fetched at the same time, by seperating them with a , (Comma) and they must be in sequential order
+* Up to 10 entity IDs (characters, alliances, etc. but not killmails) can be fetched at the same time, by separating them with a , (Comma) and they must be in sequential order
 * pastSeconds returns only kills that have happened in the past x seconds.
 * pastSeconds can maximum go up to 7 days (604800 seconds)
 * iskValue will returns killmails that have a value equal to or greater than the value passed
@@ -37,7 +37,6 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * If you do not pass /killID/ then you must pass at least two of the following modifiers. ''/w-space/'', '/solo/' or any of the '/xID/' ones. (characterID, allianceID, factionID etc.)
 * JSONP is available
 * The API has CORS set.
-* Page requests over 10 are only allowed for characterID, corporationID and allianceID
 * The modifier zkbOnly returns a very limited amount of data, including the killID, hash, points, and value of the kill. Everything else can be fetched using the killID + hash in your code.
 
 ### Defaults
