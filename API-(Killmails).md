@@ -11,7 +11,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 
 ### Rules
 * Do not hammer the server with API requests. Be polite.
-* If you must do several requests in a row, place space them out as much as possible.
+* If you must do several requests in a row, please space them out as much as possible.
 * Please send 'Accept-Encoding: gzip' as header, to help save bandwidth.
 * Please send 'User-Agent: **\<something>**' as a header. Replace **\<something>** with your name, email, website etc. Example: User-Agent: https://example.com/ Maintainer: Bob <bob@example.com>
 
