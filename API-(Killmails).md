@@ -1,5 +1,5 @@
 ## ** ATTENTION **
-Are you looking to get all the killmails as they happen? Check out [RedisQ](https://github.com/zKillboard/RedisQ) rather than relying on the API.
+Are you looking to get all the killmails as they happen? Check out Websocket or RedisQ.
 
 ##
 
