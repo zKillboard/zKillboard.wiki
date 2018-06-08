@@ -3,8 +3,7 @@ Are you looking to get all the killmails as they happen? Check out Websocket or 
 
 ##
 * [Websocket](https://github.com/zKillboard/zKillboard/wiki/Websocket).
-* [RedisQ](https://github.com/zKillboard/RedisQ).
+* [RedisQ is provided as a mechanism for "pushing" killmails.](https://github.com/zKillboard/RedisQ).
 * [An API is provided for fetching killmail dumps.](https://github.com/zKillboard/zKillboard/wiki/API-(History))
 * [An API is provided for fetching killmails.](https://github.com/zKillboard/zKillboard/wiki/API-(Killmails))
 * [An API is provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
-* [RedisQ is provided as a mechanism for "pushing" killmails.](https://github.com/zKillboard/RedisQ)
