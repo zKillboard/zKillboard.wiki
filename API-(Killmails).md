@@ -1,6 +1,10 @@
 ## ** ATTENTION **
 Are you looking to get all the killmails as they happen? Check out Websocket or RedisQ.
 
+ALSO
+
+As of Oct. 2, 2018, this API no longer returns the full killmail. It will return information as if zkbOnly is passed. To fetch the full killmail, please use CCP's ESI API.
+
 ##
 
 zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
@@ -16,7 +20,6 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * Please send 'User-Agent: **\<something>**' as a header. Replace **\<something>** with your name, email, website etc. Example: User-Agent: https://example.com/ Maintainer: Bob <bob@example.com>
 
 ### Advice
-* If you are hitting the API limit, perhaps you should condense your requests.  E.G., instead of requesting one character at a time, request multiple characters.
 * Be reasonable with your requests.  Most entities don't have new kills every single hour, keep this in mind while programming your utility.
 * When developing a tool, try caching the requests locally.
 
@@ -31,7 +34,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * pastSeconds returns only kills that have happened in the past x seconds.
 * pastSeconds can maximum go up to 7 days (604800 seconds)
 * iskValue will returns killmails that have a value equal to or greater than the value passed
-* Remember to finish with a / (Forward slash)
+* Remember to finish with a / (Forward slash), requests without this will silently fail.
 * All modifiers can be combined in any order
 * If you do not pass /killID/ then you must pass at least two of the following modifiers. ''/w-space/'', '/solo/' or any of the '/xID/' ones. (characterID, allianceID, factionID etc.)
 * JSONP is available
@@ -71,8 +74,8 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * /npc/ Boolean, pass 0 or 1
 
 ### Order modifiers
-* /orderDirection/asc/ (Oldest to latest)
-* /orderDirection/desc/ (Latest to oldest)
+* ~~/orderDirection/asc/ (Oldest to latest)~~ (deprecated)
+* ~~/orderDirection/desc/ (Latest to oldest)~~ (deprecated)
 
 ### Fetch modifiers
 * /characterID/#/
@@ -89,7 +92,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 ### Information modifiers
 * /no-items/
 * /no-attackers/
-* /zkbOnly/
+* /zkbOnly/ (This is now applied to all requests as for 2018-10-02)
 
 ### Examples
 * https://zkillboard.com/api/kills/w-space/
@@ -99,7 +102,6 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * https://zkillboard.com/api/solo/kills/characterID/268946627/
 * https://zkillboard.com/api/w-space/corporationID/98076299/
 * https://zkillboard.com/api/w-space/corporationID/98076299/page/2/
-* https://zkillboard.com/api/kills/shipID/644,638/orderDirection/asc/
 * https://zkillboard.com/api/kills/regionID/10000002/
 
 ### Deprecated
