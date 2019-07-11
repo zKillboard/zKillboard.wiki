@@ -30,7 +30,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * ~If you use startTime the orderDirection will be ascending.~ (deprecated)
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'
-* Up to 10 entity IDs (characters, alliances, etc. but not killmails) can be fetched at the same time, by separating them with a , (Comma) and they must be in sequential order
+* ~Up to 10 entity IDs (characters, alliances, etc. but not killmails) can be fetched at the same time, by separating them with a , (Comma) and they must be in sequential order~ (removed due to abuse)
 * pastSeconds returns only kills that have happened in the past x seconds.
 * pastSeconds can maximum go up to 7 days (604800 seconds)
 * iskValue will returns killmails that have a value equal to or greater than the value passed
