@@ -10,7 +10,7 @@ format: https://zkillboard.com/api/history/:date/ with :date in YYYYMMDD format
 
 The endpoint will provide the killID and hash for all killmails that zkillboard knows about on the provided date.
 
-###2019
+### 2019
 
 I've created this endpoint to keep track of kills per day:
 
