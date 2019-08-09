@@ -4,9 +4,9 @@ Are you looking to get all the killmails as they happen? Check out Websocket or 
 ##
 An API endpoint is provided as a dump feature for providing access to the history of all killmails contained within zkillboard.
 
-    https://zkillboard.com/api/history/20160816/
+    https://zkillboard.com/api/history/20160816.json
 
-format: https://zkillboard.com/api/history/:date/ with :date in YYYYMMDD format
+format: https://zkillboard.com/api/history/:date.json with :date in YYYYMMDD format
 
 The endpoint will provide the killID and hash for all killmails that zkillboard knows about on the provided date.
 
