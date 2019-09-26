@@ -34,7 +34,7 @@ Simplified version of the killmail includes only a subset of the victim's inform
 {
     "action" : "littlekill",
     "killID" : 70314568,
-    "hash": "4adf44d47919d165516ff86bbd4d4aabe00ed981"
+    "hash": "4adf44d47919d165516ff86bbd4d4aabe00ed981",
     "character_id": 202138874,
     "corporation_id": 98058224,
     "alliance_id": 99006756,
