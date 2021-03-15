@@ -26,7 +26,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 ### Extra Info (Read before you start fetching)
 * All IDs used with the API are CCP IDs
 * The API will deliver a maximum of 200 killmails per request.
-* startTime and endTime is datetime timestamps, in the format 'YmdHi'.. Example '2012-11-25 19:00' is written as '201211251900'. These must end in 00.
+* ~startTime and endTime is datetime timestamps, in the format 'YmdHi'.. Example '2012-11-25 19:00' is written as '201211251900'. These must end in 00.~ (deprecated due to abuse)
 * ~If you use startTime the orderDirection will be ascending.~ (deprecated)
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'
@@ -55,8 +55,8 @@ zKillboard provides an API that allows access to fetch all killmails held within
 ### Page / Time / Limit modifiers
 * ~~/limit/#/~~ *Now disallowed because of abuse*
 * /page/#/
-* /startTime/YmdHi/ (must end in 00)
-* /endTime/YmdHi/ (must end in 00)
+* ~/startTime/YmdHi/ (must end in 00)~ (deprecated due to abuse)
+* ~/endTime/YmdHi/ (must end in 00)~ (deprecated due to abuse)
 * /year/Y/ (requires month as well or will be ignored)
 * /month/m/
 * /pastSeconds/s/
