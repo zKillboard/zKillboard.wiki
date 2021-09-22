@@ -5,6 +5,8 @@ ALSO
 
 As of Oct. 2, 2018, this API no longer returns the full killmail. It will return information as if zkbOnly is passed. To fetch the full killmail, please use CCP's ESI API.
 
+If you're looking to fetch the entire killmail history in bulk, the zkillboard data is available at [EVE Ref Data](https://data.everef.net/killmails/).
+
 ##
 
 zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
