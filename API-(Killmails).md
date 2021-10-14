@@ -10,8 +10,12 @@ Because of rampant, extensive, and long term abuse, all filters have been disabl
 ### Accepted examples
 
     https://zkillboard.com/api/characterID/1633218082/
+    https://zkillboard.com/api/corporationID/98207592/
+    https://zkillboard.com/api/allianceID/1354830081/
 
-### Not Accepted examples and will be redirected to accepted example above
+Entity type followed by ID will be accepted. See Fetch modifiers section for a full list.
+
+### Not Accepted examples and will be redirected to the base filter.
 
     https://zkillboard.com/api/characterID/1633218082/kills/
     https://zkillboard.com/api/characterID/1633218082/solo/
