@@ -3,19 +3,19 @@ Are you looking to get all the killmails as they happen? Check out Websocket or 
 
 If you're looking to fetch the entire killmail history in bulk, the zkillboard data is available at [EVE Ref Data](https://data.everef.net/killmails/).
 
-# NOTICE
+# **NOTICE**
 
 Because of rampant, extensive, and long term abuse, all filters have been disabled with the exception of the very base filter. I'm sorry for this, but the cat and mouse game must come to a stop. I am looking at alternatives, but for the time being, this will be the state of the API.
 
-### Accepted EXAMPLES
+### Accepted examples
 
-https://zkillboard.com/api/characterID/1633218082/
+    https://zkillboard.com/api/characterID/1633218082/
 
 ### Not Accepted examples and will be redirected to accepted example above
 
-https://zkillboard.com/api/characterID/1633218082/kills/
-https://zkillboard.com/api/characterID/1633218082/solo/
-https://zkillboard.com/api/characterID/1633218082/year/2015/
+    https://zkillboard.com/api/characterID/1633218082/kills/
+    https://zkillboard.com/api/characterID/1633218082/solo/
+    https://zkillboard.com/api/characterID/1633218082/year/2015/
 
 # ALL FILTERS BELOW ARE DEPRECATED AS OF 2021-10-14
 
