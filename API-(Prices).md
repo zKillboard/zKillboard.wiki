@@ -8,9 +8,9 @@ zKillboard provides a prices API that allows access to all market prices that zK
 
 Formatting for the API works like so:
 
-https://zkillboard.com/api/prices/typeID/
+    https://zkillboard.com/api/prices/typeID/
 
 Example:
 
-https://zkillboard.com/api/price/34/
-https://zkillboard.com/api/price/638/
+    https://zkillboard.com/api/price/34/
+    https://zkillboard.com/api/price/638/
