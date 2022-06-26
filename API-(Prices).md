@@ -12,5 +12,5 @@ Formatting for the API works like so:
 
 Example:
 
-    https://zkillboard.com/api/price/34/
-    https://zkillboard.com/api/price/638/
+    https://zkillboard.com/api/prices/34/
+    https://zkillboard.com/api/prices/638/
