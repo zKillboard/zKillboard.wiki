@@ -58,6 +58,7 @@ A list of all filter types:
 * constellation:
 * region:
 * location:
+* label:
 * all:* (special channel, receives all killmails in simplified format)
 
 Add the ID of the entity after the colon (:) and pass the action `sub` with that channel to subscribe to it and receive the simplified version of the killmail:
