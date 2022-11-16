@@ -3,7 +3,7 @@
 zkillboard provides a websocket that can be connected at `wss://zkillboard.com/websocket/`
 By default, the websocket does not provide any information when connected, you must pass a subscribe command. See below for examples.
 
-To test this as a human, go to https://www.websocket.org/echo.html and enter `wss://zkillboard.com/websocket/` for the location. Connect, and then send `{"action":"sub","channel":"killstream"}`. You may have to wait a few moments, the websocket only publishes kills as zkillboard receives them. A constantly busy channel would be `{"action":"sub","channel":"public"}`.
+To test this as a human, go to https://websocketking.com/ and enter `wss://zkillboard.com/websocket/` for the location. Connect, and then send `{"action":"sub","channel":"killstream"}` as a payload. You may have to wait a few moments, the websocket only publishes kills as zkillboard receives them. A constantly busy channel would be `{"action":"sub","channel":"public"}`.
 
 **All messages are in JSON format.**
 
