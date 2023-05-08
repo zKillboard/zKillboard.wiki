@@ -89,7 +89,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * https://zkillboard.com/api/kills/w-space/
 * https://zkillboard.com/api/losses/solo/
 * https://zkillboard.com/api/kills/characterID/268946627/
-* https://zkillboard.com/api/kills/characterID/268946627,1633218082/
+* ~https://zkillboard.com/api/kills/characterID/268946627,1633218082/~ (deprecated due to abuse)
 * https://zkillboard.com/api/solo/kills/characterID/268946627/
 * https://zkillboard.com/api/w-space/corporationID/98076299/
 * https://zkillboard.com/api/w-space/corporationID/98076299/page/2/
