@@ -76,7 +76,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * /factionID/#/
 * /shipTypeID/#/
 * /groupID/#/
-* /solarSystemID/#/
+* /systemID/#/
 * /regionID/#/
 * /warID/#/
 * /iskValue/#/
