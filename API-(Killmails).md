@@ -73,7 +73,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * /killID/#/
 
 ### Information modifiers
-* /zkbOnly/ (Redundant - This is now applied to all requests as for 2018-10-02)
+* /zkbOnly/ (Redundant - This is now applied to all requests as of 2018-10-02)
 
 ### Examples
 * https://zkillboard.com/api/kills/w-space/
