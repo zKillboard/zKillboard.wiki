@@ -19,7 +19,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 
 ### Extra Info (Read before you start fetching)
 * All IDs used with the API are CCP IDs
-* The API will deliver a maximum of 200 killmails per request.
+* The API will deliver a maximum of 1000 killmails per request.
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'
 * pastSeconds returns only kills that have happened in the past x seconds.
