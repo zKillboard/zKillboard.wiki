@@ -8,20 +8,6 @@ To test this as a human, go to https://websocketking.com/ and enter `wss://zkill
 **All messages are in JSON format.**
 
 ***
-### Killstream
-
-### killstream via websocket has been removed, please use redisq option
-
-~~Below is example JSON that will subscribe you to the flood of killmails as zkillboard gets them. The format of these killmails is the raw data as if it was received from CCP's killmail endpoints with the additional of zkillboard data as stored in the "zkb" block.~~
-
-```json
-{
-    "action":"sub",
-    "channel":"killstream",
-    "note": "THIS IS KEPT HERE FOR EXAMPLE PURPOSES ONLY AND WILL NO LONGER PROVIDE DATA"
-}
-```
-***
 ### Filter
 
 Every killmail has multiple entities tied to it, and each of these entries will publish a simplified version of the killmail. For example, https://zkillboard.com/kill/70314568/ will be published to:
@@ -84,7 +70,21 @@ There is a channel, "public", that provides information geared towards displayin
     "channel":"public"
 }
 ```
+***
+### ~~Killstream~~
 
+### killstream via websocket has been removed, please use redisq option
+
+~~Below is example JSON that will subscribe you to the flood of killmails as zkillboard gets them. The format of these killmails is the raw data as if it was received from CCP's killmail endpoints with the additional of zkillboard data as stored in the "zkb" block.~~
+
+```json
+{
+    "action":"sub",
+    "channel":"killstream",
+    "note": "THIS IS KEPT HERE FOR EXAMPLE PURPOSES ONLY AND WILL NO LONGER PROVIDE DATA"
+}
+```
+***
 
 
 
