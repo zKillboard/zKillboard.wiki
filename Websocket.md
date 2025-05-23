@@ -17,7 +17,8 @@ To test this as a human, go to https://websocketking.com/ and enter `wss://zkill
 ```json
 {
     "action":"sub",
-    "channel":"killstream"
+    "channel":"killstream",
+    "note": "THIS IS KEPT HERE FOR EXAMPLE PURPOSES ONLY AND WILL NO LONGER PROVIDE DATA"
 }
 ```
 ***
