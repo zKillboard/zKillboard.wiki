@@ -9,7 +9,10 @@ To test this as a human, go to https://websocketking.com/ and enter `wss://zkill
 
 ***
 ### Killstream
-Below is example JSON that will subscribe you to the flood of killmails as zkillboard gets them. The format of these killmails is the raw data as if it was received from CCP's killmail endpoints with the additional of zkillboard data as stored in the "zkb" block.
+
+### killstream via websocket has been removed, please use redisq option
+
+~~Below is example JSON that will subscribe you to the flood of killmails as zkillboard gets them. The format of these killmails is the raw data as if it was received from CCP's killmail endpoints with the additional of zkillboard data as stored in the "zkb" block.~~
 
 ```json
 {
