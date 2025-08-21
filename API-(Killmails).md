@@ -1,5 +1,5 @@
 ## ** ATTENTION **
-Are you looking to get all the killmails as they happen? Check out Websocket or RedisQ.
+Are you looking to get all the killmails as they happen? Check out RedisQ.
 
 If you're looking to fetch the entire killmail history in bulk, the ESI killboard data is available at [EVE Ref Data](https://data.everef.net/killmails/).
 
