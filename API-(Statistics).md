@@ -1,5 +1,5 @@
 ## ** ATTENTION **
-Are you looking to get all the killmails as they happen? Check out Websocket or RedisQ.
+Are you looking to get all the killmails as they happen? Check out RedisQ.
 
 ##
 zKillboard provides a statistics API that allows access to all the stats that zKillboard holds on entities. Including number of kills, ranks, ship classes, monthly counts, etc. If you can see it on zKillboard, you can see it with this API. 
