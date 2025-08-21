@@ -1,5 +1,5 @@
 ## ** ATTENTION **
-Are you looking to get all the killmails as they happen? Check out Websocket or RedisQ.
+Are you looking to get all the killmails as they happen? Check out RedisQ.
 
 ##
 zKillboard provides a prices API that allows access to all market prices that zKillboard uses to help calculate values of killmails.
