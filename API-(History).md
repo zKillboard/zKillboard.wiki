@@ -1,5 +1,5 @@
 ## ** ATTENTION **
-Are you looking to get all the killmails as they happen? Check out Websocket or RedisQ.
+Are you looking to get all the killmails as they happen? Check out RedisQ.
 
 ##
 An API endpoint is provided as a dump feature for providing access to the history of all killmails contained within zkillboard.
