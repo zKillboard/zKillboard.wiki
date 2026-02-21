@@ -55,7 +55,7 @@ I was going to call it r2z but I just had to give a respectful nod to a great li
 
 ### How often is the `sequence.json` file updated?
 
-Every fifty one killmails a new `sequence.json` with an updated `sequence_id`.
+Every fifty one killmails a new `sequence.json` is uploaded with the latest `sequence_id`.
 
 ### I want to filter what killmails I have to fetch, how do I do that?
 
