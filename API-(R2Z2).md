@@ -1,3 +1,5 @@
+# R2Z2 ‐ Ephemeral Killmail Storage for API Iteration (β)
+
 As zKillboard parses killmails each one is giving a sequence.  This sequence provides a means to iterate new killmails as zKill receives, parses, and then posts to the R2Z2 Cloudflare R2 Bucket (S3 compatible).
 
 To discover and iterate these killmails, view a starting sequence `https://r2z2.zkillboard.com/ephemeral/sequence.json` and this will look similar to
