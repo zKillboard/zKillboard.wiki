@@ -49,6 +49,10 @@ while (true) {
 
 ## FAQ
 
+### Why did you call it R2Z2?
+
+I was going to call it r2z but I just had to give a respectful nod to a great little droid.
+
 ### I want to filter what killmails I have to fetch, how do I do that?
 
 All sequence files must be iterated in order. If you need to filter by region, alliance, ship type, etc., perform that filtering after retrieving the killmail data.
