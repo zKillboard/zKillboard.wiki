@@ -59,9 +59,7 @@ Every fifty one killmails a new `sequence.json` is uploaded with the latest `seq
 
 ### I want to filter what killmails I have to fetch, how do I do that?
 
-All sequence files must be iterated in order. If you need to filter by region, alliance, ship type, etc., perform that filtering after retrieving the killmail data.
-
-The feed provides an ordered stream of killmails; selection, filtering logic, and any optimization on your side are the responsibility of the consumer.
+If you need to filter by region, alliance, ship type, etc., perform that filtering after retrieving the killmail data. The feed provides an ordered stream of killmails; selection, filtering logic, and any optimization on your side are the responsibility of the consumer.
 
 ### Will the JSON structure change?
 
