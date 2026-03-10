@@ -37,12 +37,13 @@ Following is a pseudocode of one method to iterate the files:
 sequence = getSequenceFromSequenceJson() // sequence.json
 while (true) {
   raw = getThatSequenceFile(sequence) // e.g. 96088891
-  if (raw.status == 404) {
-    sleep(6000) // try again after 6000ms
-  } else {
+  if (raw.status == 200) {
     doStuffWithIt(raw)
     sleep(100) // sleep 100ms to keep poll rate at 10/s
     sequence++
+  } else {
+    // Got a 404, or maybe some other error
+    sleep(6000) // try again after 6000ms
   }
 }
 ```
