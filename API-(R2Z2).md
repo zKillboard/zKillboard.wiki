@@ -98,3 +98,6 @@ Since late 2008 there has been an average of 1 new killmail every 5.5 seconds.  
 
 Polling more aggressively than documented provides no benefit and may result in your access being restricted. If blocked, you will receive HTTP 403 responses and will not be able to retrieve further killmails. To avoid disruption, observe the at minimum 6-second delay after a 404. 
 
+### I'm trying to access R2Z2 but I keep getting a 403, why?
+
+If you're just starting out and getting a 403, check your user agent.  If it is blank Cloudflare will block you.  If you don't think that's the case and you were banned, please visit the zKillboard Discord https://discord.gg/sV2kkwg8UD and stop by the R2Z2 channel.
