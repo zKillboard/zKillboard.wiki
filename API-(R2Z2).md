@@ -88,7 +88,7 @@ Of course!  Keep in mind the files are ephemeral.  If you're looking for a full 
 
 ### Is there a rate limit?
 
-Yes.  The R2 has a rate limit of 20 requests per second per IP.  If you go over this limit you will receive a 429 http status code.
+Yes.  The R2 has a rate limit of 15 requests per second per IP.  Violators will be banned for 1 hour.
 
 ### Why do I have to wait 6 seconds when I receive a 404?
 
