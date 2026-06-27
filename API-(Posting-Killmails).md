@@ -8,14 +8,14 @@ Parameters:
 
 | Name | Required | Description |
 | --- | --- | --- |
-| `killmailurl` | Yes | Valid ESI killmail URL, such as `https://esi.evetech.net/latest/killmails/{killID}/{hash}/`. |
+| `killmailurl` | Yes | Valid ESI killmail URL, such as `https://esi.evetech.net/killmails/{killID}/{hash}/`. |
 | `delay` | No | Optional form field for delayed publishing. Valid values are `0` ASAP, `1` 1 hour, `2` 3 hours, `3` 8 hours, `4` 24 hours, and `5` 72 hours. Missing or invalid values default to `0`. |
 
 ```python
 response = requests.post(
     "https://zkillboard.com/post/",
     data={
-        'killmailurl': f"https://esi.evetech.net/latest/killmails/{killmail_id}/{killmail_hash}/",
+        'killmailurl': f"https://esi.evetech.net/killmails/{killmail_id}/{killmail_hash}/",
         'delay': 1,
     },
     headers={
