@@ -41,7 +41,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * ''#'' is a number
 * ''YmdHi'' is a timestamp in the following format: ''201201012300'' (2012-01-01 23:33)
 * ''Y'' is a year in the following format: ''2012''
-* ''m'' is a month in the following format: ''01''
+* ''m'' is a month in the following format: ''1'' or ''12'' (no 0 prefix for months)
 
 ### Page / Time / Limit modifiers
 * /page/#/
