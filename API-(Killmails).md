@@ -1,8 +1,3 @@
-## ** ATTENTION **
-Are you looking to get all the killmails as they happen? Check out RedisQ.
-
-If you're looking to fetch the entire killmail history in bulk, the ESI killboard data is available at [EVE Ref Data](https://data.everef.net/killmails/).
-
 zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
 
 [An API is also provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
