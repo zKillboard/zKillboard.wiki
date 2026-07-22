@@ -10,9 +10,21 @@ Formatting for the API works like so:
 
 https://zkillboard.com/api/stats/entityType/entityID/
 
+This redirects to the default kills sorted endpoint:
+
+https://zkillboard.com/api/stats/entityType/entityID/kills/
+
+Top lists can also be sorted by ISK value:
+
+https://zkillboard.com/api/stats/entityType/entityID/isk/
+
 Example:
 
-https://zkillboard.com/api/stats/corporationID/98330748/
+https://zkillboard.com/api/stats/corporationID/98330748/kills/
+
+https://zkillboard.com/api/stats/corporationID/98330748/isk/
+
+The sort option affects the topLists section only. Valid sort options are `kills` and `isk`; other values are invalid.
 
 Valid entityID's are based on the ID's provided by CCP.
 
