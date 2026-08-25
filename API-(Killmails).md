@@ -1,3 +1,5 @@
+> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+
 zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
 
 [An API is also provided for fetching statistics.](https://github.com/zKillboard/zKillboard/wiki/API-(Statistics))
@@ -13,7 +15,7 @@ zKillboard provides an API that allows access to fetch all killmails held within
 * When developing a tool, try caching the requests locally.
 
 ### Extra Info (Read before you start fetching)
-* All IDs used with the API are CCP IDs
+* All IDs used with the API are Entity IDs.
 * The API will deliver a maximum of 1000 killmails per request.
 * '/w-space/' and '/solo/' can be combined with '/kills/' and '/losses/'
 * To get combined '/kills/' and '/losses/', don't pass either '/kills/' or '/losses/'

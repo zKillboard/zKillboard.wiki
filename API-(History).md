@@ -1,3 +1,5 @@
+> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+
 ## Killmails/Hashes
 
 An API endpoint is provided as a dump feature for accessing the history of all killmails contained within zKillboard. This endpoint only includes the `killmail_id` and hash.

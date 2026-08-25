@@ -1,3 +1,9 @@
+# zKillboard API
+
+> The current, consolidated API documentation is available at [zkillboard.com/api/docs/](https://zkillboard.com/api/docs/).
+
+The pages below are retained for historical reference.
+
 ## History
 
 If you're looking for killmail dumps, this is to the place to go! [API (History)](https://github.com/zKillboard/zKillboard/wiki/API-(History))
