@@ -1,4 +1,5 @@
-> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+> [!IMPORTANT]
+> This page is retained for historical reference. See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
 
 # R2Z2 ‐ Ephemeral Killmail Storage for API Iteration
 

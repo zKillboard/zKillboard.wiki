@@ -1,4 +1,5 @@
-> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+> [!IMPORTANT]
+> This page is retained for historical reference. See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
 
 zKillboard provides a statistics API that allows access to all the stats that zKillboard holds on entities. Including number of kills, ranks, ship classes, monthly counts, etc. If you can see it on zKillboard, you can see it with this API. 
 

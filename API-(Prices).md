@@ -1,4 +1,5 @@
-> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+> [!IMPORTANT]
+> This page is retained for historical reference. See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
 
 zKillboard provides a prices API that allows access to all market prices that zKillboard uses to help calculate values of killmails.
 

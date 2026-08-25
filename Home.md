@@ -1,8 +1,9 @@
 # zKillboard API
 
+> [!IMPORTANT]
 > The current, consolidated API documentation is available at [zkillboard.com/api/docs/](https://zkillboard.com/api/docs/).
-
-The pages below are retained for historical reference.
+>
+> The pages below are retained for historical reference.
 
 ## History
 

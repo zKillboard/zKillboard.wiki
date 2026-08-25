@@ -1,4 +1,5 @@
-> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+> [!IMPORTANT]
+> This page is retained for historical reference. See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
 
 zKillboard provides an API that allows access to fetch all killmails held within the database using various filters.
 

@@ -1,4 +1,5 @@
-> **This page is retained for historical reference.** See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
+> [!IMPORTANT]
+> This page is retained for historical reference. See the [current zKillboard API documentation](https://zkillboard.com/api/docs/).
 
 ## Posting Killmails
 
